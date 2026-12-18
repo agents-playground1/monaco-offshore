@@ -1,0 +1,26 @@
+﻿<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MONACO / Offshore</title>
+<style>
+*{box-sizing:border-box}body{margin:0;overflow:hidden;background:#07182b;color:#fff;font:14px Arial,'Malgun Gothic',sans-serif;user-select:none}canvas,#veil,section{position:absolute;inset:0;width:100%;height:100%}
+#veil{pointer-events:none;background:linear-gradient(90deg,#021323ef,#021323ac 30%,transparent 69%),linear-gradient(0deg,#031322a8,transparent 30%)}
+section{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:5.8vw;gap:2.4vh}
+[hidden]{display:none!important}h1{margin:0;font:italic 1000 clamp(54px,7.85vw,145px)/.84 Arial;letter-spacing:-.065em;transform:skew(-4deg);text-shadow:0 4px 24px #07132738}h1 span{font-size:.74em;color:#ff582e;letter-spacing:-.045em}
+label,small{font:bold 12px Arial;letter-spacing:.19em}label{border-left:24px solid #ff5328;padding-left:12px}p{line-height:1.8;margin:0;color:#e6eff7;font-size:clamp(12px,1vw,18px)}
+button{border:none;color:#fff;background:#f04418;font:bold 16px Arial;padding:16px 30px;cursor:pointer;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%);min-width:192px}button:hover{background:#ff6536}button.alt{background:#173147;min-width:125px}
+#foot{position:absolute;left:5.8vw;bottom:5.5vh;line-height:1.9;color:#d8e6f3;font-size:12px}b{color:#fff}#stats{display:flex;gap:23px;border-top:1px solid #ffffff4d;padding-top:17px}#stats small{color:#b4c8da;font-size:10px;display:block;margin-bottom:4px}#stats b{font-size:16px}
+#panel{background:#021221a6;align-items:center;text-align:center;backdrop-filter:blur(6px);gap:2vh;padding:1vh}h2{margin:0;font:italic 1000 clamp(30px,6vh,86px) Arial;letter-spacing:-.04em}
+#rows{width:min(510px,88%);font: bold min(2vh,16px) monospace}#rows div{display:flex;justify-content:space-between;padding:1vh 15px;border-bottom:1px solid #ffffff35}#rows .me{background:#ef451d}
+#load{position:fixed;inset:0;background:#04182a;display:grid;place-content:center;font:bold italic 24px Arial}
+@media(max-height:580px){#foot{bottom:2vh}section{justify-content:flex-start}h1{font-size:10vh}button{padding:10px}#stats{padding-top:6px}}
+</style>
+<body><canvas id="view"></canvas><canvas id="hud"></canvas><div id="veil"></div>
+<section id="menu"><label>OFFSHORE SERIES　/　01</label>
+<h1>MONACO<br><span>OFFSHORE</span></h1>
+<p>모나코 해안에서 펼쳐지는 파워보트 레이스<br>주황색 게이트 사이를 통과해 가장 먼저 결승선에 도착하세요.</p>
+<div id="stats"><div><small>COURSE</small><b>9.66 KM</b></div><div><small>GRID</small><b>8 BOATS</b></div><div><small>BEST</small><b id="best">—</b></div></div>
+<button id="start">레이스 시작　↵</button>
+<div id="foot"><b>W S</b>　출력 조절　　 <b>A D</b>　조향　　 <b>Q E</b>　트림 − / +<br><b>SPACE</b>　출력 차단　　 <b>R</b>　전복 복구　　 <b>ESC</b>　메뉴</div></section>
+<section id="panel" hidden><label id="topic"></label><h2 id="head"></h2><p id="detail"></p><div id="rows"></div><div><button id="main"></button> <button id="retry" class="alt">재시작</button> <button id="exit" class="alt">메인</button></div></section>
+<div id="load">MONACO　/　LOADING</div>
+<script>/*BUNDLE*/</script></body></html>

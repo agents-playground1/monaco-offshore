@@ -1,0 +1,20 @@
+{
+  "name": "monaco",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node sim.cjs",
+    "build": "node build.cjs",
+    "test:browser": "node run.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1"
+  }
+}
