@@ -1,5 +1,12 @@
 ﻿# MONACO OFFSHORE
 
+![Astra 6.3](https://img.shields.io/badge/Astra-6.3-7C4DFF)
+![effort low](https://img.shields.io/badge/effort-low-4B8BBE)
+![Three.js](https://img.shields.io/badge/Three.js-WebGL%202-000000?logo=threedotjs&logoColor=white)
+![offline](https://img.shields.io/badge/offline-single%20HTML-brightgreen)
+
+![플레이 화면](race.jpg)
+
 ## 바로 실행
 
 Monaco.html을 Chrome이나 Edge에서 연다. 인터넷과 별도 서버는 필요 없다. WebGL 2와 하드웨어 가속을 권장한다. 시작 버튼을 누르면 소리가 활성화된다. 창을 벗어나면 경기 중에는 자동으로 일시정지된다.
